@@ -25,7 +25,7 @@ Table of Contents:
     - [Orchestration Frameworks](#orchestration-frameworks)
         - [Generative Software Frameworks](#generative-software-frameworks) (13)
         - [AI Workflow Orchestrators](#ai-workflow-orchestrators) (14)
-        - [Language Agent Frameworks](#language-agent-frameworks) (7)
+        - [Language Agent Frameworks](#language-agent-frameworks) (8)
     - [Cognitive Architecture Frameworks](#cognitive-architecture-frameworks)
         - [End-to-End Optimizers](#end-to-end-optimizers) (6)
         - [Continual Learning Agents](#continual-learning-agents) (4)
@@ -252,6 +252,7 @@ Table of Contents:
 - [kyegomez/swarms](https://github.com/kyegomez/swarms) (5805 Python) - Swarms is an enterprise-grade, production-ready multi-agent orchestration framework designed to enable complex AI workflows with high scalability, flexibility, and robust developer and security features.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (138767 Jupyter Notebook) - LangChain is a versatile framework for building and deploying applications powered by large language models, offering interoperability, real-time data integration, and advanced agent orchestration capabilities.
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) (24052 Python) - LangGraph is a low-level orchestration framework for building resilient, controllable AI language agents with customizable architectures, long-term memory, and real-time streaming support, used by major companies and integrated with the LangChain ecosystem.
+- [wanxingai/LightAgent](https://github.com/wanxingai/LightAgent) (1135 Python) - LightAgent is a lightweight Python framework for building tool-using agents with memory, MCP/SSE integration, reusable Skills, deterministic LightFlow workflows, tracing, and LightSwarm multi-agent collaboration.
 - [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) (28072 C#) - Semantic Kernel is an enterprise-ready orchestration framework by Microsoft that enables developers to build and deploy intelligent AI agents and multi-agent systems using cutting-edge large language model technology.
 - [MotiaDev/motia](https://github.com/MotiaDev/motia) (17747 TypeScript) - Motia is a modern unified backend framework that integrates APIs, events, background jobs, and AI agents into a single cohesive system with built-in state management, observability, and multi-language support.
 - [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) (6232 TypeScript) - VoltAgent is an open-source TypeScript framework for building and orchestrating AI agents powered by Large Language Models, enabling developers to create scalable, customizable, and maintainable AI applications with modular components and visual monitoring.
